@@ -1,0 +1,38 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+// Date        : Mon Dec  8 21:19:32 2025
+// Host        : uBpret running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub
+//               d:/Xilinx/projet_VGA_vrai/video_stream-processing/Video_Strem_Processing/source/VGA_source_bd/ip/VGA_source_bd_v_tc_1_0/VGA_source_bd_v_tc_1_0_stub.v
+// Design      : VGA_source_bd_v_tc_1_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xc7z020clg484-1
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* x_core_info = "v_tc,Vivado 2022.2" *)
+module VGA_source_bd_v_tc_1_0(clk, clken, det_clken, gen_clken, sof_state, 
+  hsync_in, hblank_in, vsync_in, vblank_in, active_video_in, hsync_out, hblank_out, vsync_out, 
+  vblank_out, active_video_out, resetn, fsync_out)
+/* synthesis syn_black_box black_box_pad_pin="clk,clken,det_clken,gen_clken,sof_state,hsync_in,hblank_in,vsync_in,vblank_in,active_video_in,hsync_out,hblank_out,vsync_out,vblank_out,active_video_out,resetn,fsync_out[0:0]" */;
+  input clk;
+  input clken;
+  input det_clken;
+  input gen_clken;
+  input sof_state;
+  input hsync_in;
+  input hblank_in;
+  input vsync_in;
+  input vblank_in;
+  input active_video_in;
+  output hsync_out;
+  output hblank_out;
+  output vsync_out;
+  output vblank_out;
+  output active_video_out;
+  input resetn;
+  output [0:0]fsync_out;
+endmodule

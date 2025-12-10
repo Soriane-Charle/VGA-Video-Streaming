@@ -1,0 +1,185 @@
+
+
+================================================================
+== Vitis HLS Report for 'Axis_Stream_invert'
+================================================================
+* Date:           Mon Dec  8 21:44:15 2025
+
+* Version:        2022.2 (Build 3670227 on Oct 13 2022)
+* Project:        Axis_Stream_Inverter
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  1.034 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        ?|        ?|         ?|         ?|    ?|    ?|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_18_1  |        ?|        ?|         3|          1|          1|     ?|       yes|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     58|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        0|    -|      37|     42|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|     56|    -|
+|Register         |        -|    -|      41|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      78|    156|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------+------------+---------+----+----+----+-----+
+    |   Instance   |   Module   | BRAM_18K| DSP| FF | LUT| URAM|
+    +--------------+------------+---------+----+----+----+-----+
+    |CTRL_s_axi_U  |CTRL_s_axi  |        0|   0|  37|  42|    0|
+    +--------------+------------+---------+----+----+----+-----+
+    |Total         |            |        0|   0|  37|  42|    0|
+    +--------------+------------+---------+----+----+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |ap_block_state2_pp0_stage0_iter0  |       and|   0|  0|   2|           1|           1|
+    |tmp_nbreadreq_fu_90_p9            |       and|   0|  0|   2|           1|           0|
+    |ap_block_pp0_stage0_01001         |        or|   0|  0|   2|           1|           1|
+    |tmp_data_V_2_fu_187_p3            |    select|   0|  0|  24|           1|          24|
+    |ap_enable_pp0                     |       xor|   0|  0|   2|           1|           2|
+    |ap_enable_reg_pp0_iter1           |       xor|   0|  0|   2|           2|           1|
+    |r_V_fu_181_p2                     |       xor|   0|  0|  24|          24|           2|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0|  58|          31|          31|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                |  20|          4|    1|          4|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter2  |   9|          2|    1|          2|
+    |m_out_TDATA_blk_n        |   9|          2|    1|          2|
+    |s_in_TDATA_blk_n         |   9|          2|    1|          2|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  56|         12|    5|         12|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------+----+----+-----+-----------+
+    |              Name              | FF | LUT| Bits| Const Bits|
+    +--------------------------------+----+----+-----+-----------+
+    |VidOrig_nVideoInv_read_reg_194  |   1|   0|    1|          0|
+    |ap_CS_fsm                       |   3|   0|    3|          0|
+    |ap_enable_reg_pp0_iter0         |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1         |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2         |   1|   0|    1|          0|
+    |tmp_data_V_2_reg_232            |  24|   0|   24|          0|
+    |tmp_dest_V_reg_227              |   1|   0|    1|          0|
+    |tmp_id_V_reg_222                |   1|   0|    1|          0|
+    |tmp_keep_V_reg_202              |   3|   0|    3|          0|
+    |tmp_last_V_reg_217              |   1|   0|    1|          0|
+    |tmp_strb_V_reg_207              |   3|   0|    3|          0|
+    |tmp_user_V_reg_212              |   1|   0|    1|          0|
+    +--------------------------------+----+----+-----+-----------+
+    |Total                           |  41|   0|   41|          0|
+    +--------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++--------------------+-----+-----+--------------+--------------------+--------------+
+|      RTL Ports     | Dir | Bits|   Protocol   |    Source Object   |    C Type    |
++--------------------+-----+-----+--------------+--------------------+--------------+
+|s_axi_CTRL_AWVALID  |   in|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_AWREADY  |  out|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_AWADDR   |   in|    5|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_WVALID   |   in|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_WREADY   |  out|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_WDATA    |   in|   32|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_WSTRB    |   in|    4|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_ARVALID  |   in|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_ARREADY  |  out|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_ARADDR   |   in|    5|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_RVALID   |  out|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_RREADY   |   in|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_RDATA    |  out|   32|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_RRESP    |  out|    2|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_BVALID   |  out|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_BREADY   |   in|    1|         s_axi|                CTRL|        scalar|
+|s_axi_CTRL_BRESP    |  out|    2|         s_axi|                CTRL|        scalar|
+|ap_clk              |   in|    1|  ap_ctrl_none|  Axis_Stream_invert|  return value|
+|ap_rst_n            |   in|    1|  ap_ctrl_none|  Axis_Stream_invert|  return value|
+|s_in_TDATA          |   in|   24|          axis|       s_in_V_data_V|       pointer|
+|s_in_TVALID         |   in|    1|          axis|       s_in_V_dest_V|       pointer|
+|s_in_TREADY         |  out|    1|          axis|       s_in_V_dest_V|       pointer|
+|s_in_TDEST          |   in|    1|          axis|       s_in_V_dest_V|       pointer|
+|s_in_TKEEP          |   in|    3|          axis|       s_in_V_keep_V|       pointer|
+|s_in_TSTRB          |   in|    3|          axis|       s_in_V_strb_V|       pointer|
+|s_in_TUSER          |   in|    1|          axis|       s_in_V_user_V|       pointer|
+|s_in_TLAST          |   in|    1|          axis|       s_in_V_last_V|       pointer|
+|s_in_TID            |   in|    1|          axis|         s_in_V_id_V|       pointer|
+|m_out_TDATA         |  out|   24|          axis|      m_out_V_data_V|       pointer|
+|m_out_TVALID        |  out|    1|          axis|      m_out_V_dest_V|       pointer|
+|m_out_TREADY        |   in|    1|          axis|      m_out_V_dest_V|       pointer|
+|m_out_TDEST         |  out|    1|          axis|      m_out_V_dest_V|       pointer|
+|m_out_TKEEP         |  out|    3|          axis|      m_out_V_keep_V|       pointer|
+|m_out_TSTRB         |  out|    3|          axis|      m_out_V_strb_V|       pointer|
+|m_out_TUSER         |  out|    1|          axis|      m_out_V_user_V|       pointer|
+|m_out_TLAST         |  out|    1|          axis|      m_out_V_last_V|       pointer|
+|m_out_TID           |  out|    1|          axis|        m_out_V_id_V|       pointer|
++--------------------+-----+-----+--------------+--------------------+--------------+
+

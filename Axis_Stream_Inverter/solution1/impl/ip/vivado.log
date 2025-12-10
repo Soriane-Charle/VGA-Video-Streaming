@@ -1,0 +1,18 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Mon Dec  8 21:45:48 2025
+# Process ID: 18476
+# Current directory: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Axis_Stream_Inverter/solution1/impl/ip
+# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Axis_Stream_Inverter/solution1/impl/ip/vivado.log
+# Journal file: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Axis_Stream_Inverter/solution1/impl/ip\vivado.jou
+# Running On: uBpret, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 2, Host memory: 8340 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+ipx::create_core: Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 400.609 ; gain = 76.125
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  8 21:46:32 2025...

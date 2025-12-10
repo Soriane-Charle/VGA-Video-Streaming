@@ -1,0 +1,10 @@
+<root versionMajor = "1" versionMinor = "5">
+  <kernel src_name="AXI_inverter" language="c" hwCtrl="ap_ctrl_hs" mem_layout="fpga64-xilinx-none">
+    <args>
+      <arg id="0" access_type="r" src_name="s_axis_video" src_type="stream&lt;ap_axiu&lt;8, 1, 1, 1&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="56" src_size_or_depth="1" hw_interface="AXI-Stream" hw_name="s_axis_video" hw_bitwidth="56" hw_size_or_depth="1"/>
+      <arg id="1" access_type="w" src_name="m_axis_video" src_type="stream&lt;ap_axiu&lt;8, 1, 1, 1&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="56" src_size_or_depth="1" hw_interface="AXI-Stream" hw_name="m_axis_video" hw_bitwidth="56" hw_size_or_depth="1"/>
+      <arg id="2" access_type="r" src_name="VidOrig_nVideoInv" src_type="bool" src_isptr="0" src_bitwidth="1" src_size_or_depth="1" hw_interface="S_AXILite" hw_name="CTRL_BUS" hw_bitwidth="32" hw_size_or_depth="1"/>
+    </args>
+    <return src_type="void" src_bitwidth="0" hw_interface="" hw_name="" hw_bitwidth="0" offset="0x0"/>
+  </kernel>
+</root>

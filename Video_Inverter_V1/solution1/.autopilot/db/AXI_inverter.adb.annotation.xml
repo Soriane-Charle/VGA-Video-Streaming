@@ -1,0 +1,6 @@
+<annotationInfo>
+<annotationInfo>
+<item  id="54" filename="C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_int.h" linenumber="216" name="pix_out_data_V" contextFuncName="ap_uint&lt;33&gt;" contextNormFuncName="ap_uint_33_s" moduleName="AXI_inverter" rtlName="pix_out_data_V_fu_173_p2" latency="0" BRAM="-1" DSP="-1" FF="0" LUT="8" fileDirectory="C:\Users\jm134934\Desktop\video_stream-processing"><\/item>
+<item  id="55" filename="Video_Inverter/inverter.cpp" linenumber="32" name="tmp_data_V" contextFuncName="AXI_inverter" contextNormFuncName="AXI_inverter" moduleName="AXI_inverter" rtlName="tmp_data_V_fu_179_p3" latency="0" BRAM="-1" DSP="-1" FF="0" LUT="8" fileDirectory="C:\Users\jm134934\Desktop\video_stream-processing"><\/item>
+<\/annotationInfo>
+</annotationInfo>

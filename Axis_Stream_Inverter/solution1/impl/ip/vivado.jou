@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Mon Dec  8 21:45:48 2025
+# Process ID: 18476
+# Current directory: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Axis_Stream_Inverter/solution1/impl/ip
+# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Axis_Stream_Inverter/solution1/impl/ip/vivado.log
+# Journal file: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Axis_Stream_Inverter/solution1/impl/ip\vivado.jou
+# Running On: uBpret, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 2, Host memory: 8340 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace

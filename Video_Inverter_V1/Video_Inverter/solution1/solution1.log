@@ -1,0 +1,162 @@
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.1 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Analyzing design file 'Video_Inverter/inverter.cpp' ... 
+ERROR: [HLS 207-812] 'hls_video.h' file not found: Video_Inverter/inverter.cpp:2:10
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.1 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [HLS 200-10] Analyzing design file 'Video_Inverter/inverter.cpp' ... 
+ERROR: [HLS 214-124] use of undeclared identifier 'hls': C:\Users\jm134934\Desktop\video_stream-processing\Video_Inverter\inverter.cpp:5
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.1 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [HLS 200-10] Analyzing design file 'Video_Inverter/inverter.cpp' ... 
+ERROR: [HLS 207-2981] no template named 'ap_axiu': Video_Inverter/inverter.cpp:6:9
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:32:20
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:32:40
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:34:20
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:34:34
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:38:16
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:38:30
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:39:16
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:39:30
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:40:16
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:40:30
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:41:16
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:41:30
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:42:16
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:42:28
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:43:16
+ERROR: [HLS 207-3729] member reference base type 'AXI_PIXEL' (aka 'int') is not a structure or union: Video_Inverter/inverter.cpp:43:30
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:14:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:15:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:15:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:14:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:18:9
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.1 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [HLS 200-10] Analyzing design file 'Video_Inverter/inverter.cpp' ... 
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:15:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:16:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:16:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:15:9
+WARNING: [HLS 207-1593] Ignore interface attribute or pragma which is not used in top function: Video_Inverter/inverter.cpp:19:9
+ERROR: [HLS 214-157] Top function not found: there is no function named 'AXI_inverte'
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.1 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Analyzing design file 'Video_Inverter/inverter.cpp' ... 
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' target.
+INFO: [HLS 214-131] Inlining function 'ap_uint<8>::operator=(ap_uint<8> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_axi_sdata.h:109:10)
+INFO: [HLS 214-131] Inlining function 'ap_int_base<33, true>::ap_int_base<32, true>(ap_int_base<32, true> const&)' into 'ap_int_base<32, true>::RType<8, false>::minus operator-<32, true, 8, false>(ap_int_base<32, true> const&, ap_int_base<8, false> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_int_base.h:1351:341)
+INFO: [HLS 214-131] Inlining function 'ap_int<33>::ap_int<33, true>(ap_int_base<33, true> const&)' into 'ap_int_base<32, true>::RType<8, false>::minus operator-<32, true, 8, false>(ap_int_base<32, true> const&, ap_int_base<8, false> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_int_base.h:1351:555)
+INFO: [HLS 214-131] Inlining function 'ap_int_base<33, true>::ap_int_base<8, false>(ap_int_base<8, false> const&)' into 'ap_int_base<32, true>::RType<8, false>::minus operator-<32, true, 8, false>(ap_int_base<32, true> const&, ap_int_base<8, false> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_int_base.h:1351:430)
+INFO: [HLS 214-131] Inlining function 'ap_int_base<32, true>::ap_int_base(int)' into 'ap_int_base<8, false>::RType<($_0)32, true>::minus operator-<8, false>(int, ap_int_base<8, false> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_int_base.h:1465:1263)
+INFO: [HLS 214-131] Inlining function 'ap_int_base<32, true>::RType<8, false>::minus operator-<32, true, 8, false>(ap_int_base<32, true> const&, ap_int_base<8, false> const&)' into 'ap_int_base<8, false>::RType<($_0)32, true>::minus operator-<8, false>(int, ap_int_base<8, false> const&)' (C:/Xilinx/Vitis/2020.1/common/technology/autopilot\ap_int_base.h:1465:1301)
+INFO: [HLS 214-131] Inlining function 'hls::stream<ap_axiu<8, 1, 1, 1>, 0>::empty() const' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:24:42)
+INFO: [HLS 214-131] Inlining function 'hls::stream<ap_axiu<8, 1, 1, 1>, 0>::write(ap_axiu<8, 1, 1, 1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:46:22)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:44:22)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:43:20)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:42:22)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:41:22)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:40:22)
+INFO: [HLS 214-131] Inlining function 'ap_uint<1>::operator=(ap_uint<1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:39:22)
+INFO: [HLS 214-131] Inlining function 'ap_uint<8>::operator=(ap_uint<8> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:35:26)
+INFO: [HLS 214-131] Inlining function 'ap_uint<8>::operator=(ap_uint<8> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:33:26)
+INFO: [HLS 214-131] Inlining function 'ap_uint<8>::ap_uint<33>(ap_int<33> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:33:28)
+INFO: [HLS 214-131] Inlining function 'ap_int_base<8, false>::RType<($_0)32, true>::minus operator-<8, false>(int, ap_int_base<8, false> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:33:32)
+INFO: [HLS 214-131] Inlining function 'hls::stream<ap_axiu<8, 1, 1, 1>, 0>::read(ap_axiu<8, 1, 1, 1>&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:27:15)
+INFO: [HLS 214-178] Inlining function 'ap_axiu<8, 1, 1, 1>::operator=(ap_axiu<8, 1, 1, 1> const&)' into 'AXI_inverter(hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, hls::stream<ap_axiu<8, 1, 1, 1>, 0>&, bool)' (Video_Inverter/inverter.cpp:14:0)
+INFO: [HLS 200-111] Finished Linking Time (s): cpu = 00:00:06 ; elapsed = 00:00:28 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [HLS 200-111] Finished Checking Pragmas Time (s): cpu = 00:00:06 ; elapsed = 00:00:28 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms Time (s): cpu = 00:00:06 ; elapsed = 00:00:28 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability Time (s): cpu = 00:00:06 ; elapsed = 00:00:28 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [HLS 200-111] Finished Pre-synthesis Time (s): cpu = 00:00:07 ; elapsed = 00:00:29 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [HLS 200-111] Finished Architecture Synthesis Time (s): cpu = 00:00:07 ; elapsed = 00:00:29 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'AXI_inverter' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'AXI_inverter' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_24_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111]  Elapsed time: 29.017 seconds; current allocated memory: 167.200 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111]  Elapsed time: 0.16 seconds; current allocated memory: 167.420 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'AXI_inverter' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/s_axis_video_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/m_axis_video_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'AXI_inverter/VidOrig_nVideoInv' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'AXI_inverter' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'VidOrig_nVideoInv' and 'return' to AXI-Lite port CTRL_BUS.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'AXI_inverter'.
+INFO: [HLS 200-111]  Elapsed time: 0.311 seconds; current allocated memory: 167.979 MB.
+INFO: [HLS 200-111] Finished generating all RTL models Time (s): cpu = 00:00:09 ; elapsed = 00:00:32 . Memory (MB): peak = 996.828 ; gain = 899.027
+INFO: [VHDL 208-304] Generating VHDL RTL for AXI_inverter.
+INFO: [VLOG 209-307] Generating Verilog RTL for AXI_inverter.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 801.28 MHz
+INFO: [HLS 200-112] Total elapsed time: 31.994 seconds; peak allocated memory: 167.979 MB.
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.1 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+ERROR: [IMPL 213-28] Failed to generate IP.

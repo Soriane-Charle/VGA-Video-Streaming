@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Tue Dec  9 20:13:19 2025
+# Process ID: 24240
+# Current directory: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Video_Strem_Processing/Video_Strem_Processing.runs/VGA_source_bd_bit_extraction_0_0_synth_1
+# Command line: vivado.exe -log VGA_source_bd_bit_extraction_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source VGA_source_bd_bit_extraction_0_0.tcl
+# Log file: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Video_Strem_Processing/Video_Strem_Processing.runs/VGA_source_bd_bit_extraction_0_0_synth_1/VGA_source_bd_bit_extraction_0_0.vds
+# Journal file: D:/Xilinx/projet_VGA_vrai/video_stream-processing/Video_Strem_Processing/Video_Strem_Processing.runs/VGA_source_bd_bit_extraction_0_0_synth_1\vivado.jou
+# Running On: uBpret, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 2, Host memory: 8340 MB
+#-----------------------------------------------------------
+source VGA_source_bd_bit_extraction_0_0.tcl -notrace

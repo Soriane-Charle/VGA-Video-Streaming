@@ -1,0 +1,79 @@
+#include <iostream>
+#include <fstream>
+#include <hls_stream.h>
+#include <ap_axi_sdata.h>
+
+using namespace std;
+
+#define IMG_WIDTH 640
+#define IMG_HEIGHT 480
+
+typedef ap_axiu<24,1,1,1> axis24_t;
+
+// Declare the DUT
+void gen_img(
+    int x,
+    int y,
+    int width,
+    int height,
+    int color_fg,
+    int color_bg,
+    hls::stream<axis24_t> &image
+);
+
+// Converts 24-bit RGB to a string for debug
+string rgb_to_str(uint32_t rgb) {
+    int r = (rgb >> 16) & 0xFF;
+    int g = (rgb >> 8) & 0xFF;
+    int b = rgb & 0xFF;
+
+    char buf[16];
+    snprintf(buf, sizeof(buf), "#%02X%02X%02X", r, g, b);
+    return string(buf);
+}
+
+int main() {
+    // Stream for output image
+    hls::stream<axis24_t> image_stream;
+
+    // Rectangle parameters
+    int rect_x = 100;
+    int rect_y = 50;
+    int rect_w = 200;
+    int rect_h = 100;
+
+    // Colors in 24-bit RGB format
+    int color_fg = 0xFF0000;  // Red
+    int color_bg = 0x000000;  // Black
+
+    // Call the function
+    gen_img(rect_x, rect_y, rect_w, rect_h, color_fg, color_bg, image_stream);
+
+    // Output file (PPM image format)
+    ofstream fout("output.ppm");
+    fout << "P3\n" << IMG_WIDTH << " " << IMG_HEIGHT << "\n255\n";
+
+    int pixel_count = 0;
+    int fg_count = 0;
+    int bg_count = 0;
+
+    // Read from stream and verify
+    for (int row = 0; row < IMG_HEIGHT; row++) {
+        for (int col = 0; col < IMG_WIDTH; col++) {
+            if (image_stream.empty()) {
+                cerr << "ERROR: Image stream is empty prematurely!" << endl;
+                return 1;
+            }
+
+            axis24_t pix = image_stream.read();
+            uint32_t rgb = pix.data.to_uint();
+
+            // Count foreground/background
+            if (rgb == (uint32_t)color_fg) fg_count++;
+            else if (rgb == (uint32_t)color_bg) bg_count++;
+
+            // Write pixel to PPM
+            int r = (rgb >> 16) & 0xFF;
+            int g = (rgb >> 8) & 0xFF;
+            int b = rgb & 0xFF;
+            fout << r << " " << g << " " << b << "\n

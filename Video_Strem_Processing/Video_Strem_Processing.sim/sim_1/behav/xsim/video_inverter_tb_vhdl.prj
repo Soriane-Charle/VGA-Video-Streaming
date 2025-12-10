@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Video_Strem_Processing.srcs/sources_1/video_inverter.vhd" \
+"../../../../Video_Strem_Processing.srcs/sim_1/new/video_inverter_tb.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,38 @@
+12/10/25 10:49:12: Running xcd server. This server was NOT built by gradle, but presumably rdi.
+12/10/25 10:49:12: Server was asked to start on port: '54150'
+12/10/25 10:49:12: Server is using token UUID: '58b39dc3-c3b3-4f52-b7ff-991cb715b00a'
+12/10/25 10:49:12: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:49:12: Attempting to start server on port '54150'
+12/10/25 10:49:12: Running Dispatch Server
+12/10/25 10:49:12: Version 2.2.0
+12/10/25 10:49:17: Dispatch Server: Accepted socket connection from client
+12/10/25 10:49:17: Starting Socket connection
+12/10/25 10:49:17: EXCHANGE_TOKEN received, server token: 58b39dc3-c3b3-4f52-b7ff-991cb715b00a, passed token: 58b39dc3-c3b3-4f52-b7ff-991cb715b00a
+12/10/25 10:49:17: SESSION_MGR: creating session with session uuid: '1d38c8bb-3a24-4d35-b92a-3aa141d6b86c' and name 'vitis_hls'
+12/10/25 10:49:17: KERNEL_SVC: creating session with uuid: '1d38c8bb-3a24-4d35-b92a-3aa141d6b86c' and name 'vitis_hls'
+12/10/25 10:49:17: GUIDANCE_SMGR: creating guidance session with uuid: '1d38c8bb-3a24-4d35-b92a-3aa141d6b86c' and name 'vitis_hls'
+12/10/25 10:50:01: STOP_SERVER received, server token: 58b39dc3-c3b3-4f52-b7ff-991cb715b00a, passed token: 58b39dc3-c3b3-4f52-b7ff-991cb715b00a
+12/10/25 10:50:01: Socket received request to stop server.
+12/10/25 10:50:01: Dispatch Server: do_await_stop
+12/10/25 10:50:01: SERVER: destructor for server bound to port 54150
+12/10/25 10:50:01: Server exiting with status 0.
+12/10/25 10:50:01: Closing log file.
+12/10/25 11:07:45: Running xcd server. This server was NOT built by gradle, but presumably rdi.
+12/10/25 11:07:45: Server was asked to start on port: '33978'
+12/10/25 11:07:45: Server is using token UUID: 'c694224e-dd6c-4ff0-a392-6201b7bacf09'
+12/10/25 11:07:45: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 11:07:46: Attempting to start server on port '33978'
+12/10/25 11:07:46: Running Dispatch Server
+12/10/25 11:07:46: Version 2.2.0
+12/10/25 11:07:51: Dispatch Server: Accepted socket connection from client
+12/10/25 11:07:51: Starting Socket connection
+12/10/25 11:07:51: EXCHANGE_TOKEN received, server token: c694224e-dd6c-4ff0-a392-6201b7bacf09, passed token: c694224e-dd6c-4ff0-a392-6201b7bacf09
+12/10/25 11:07:51: SESSION_MGR: creating session with session uuid: 'e2981e83-668b-4e5b-9dde-61724fec8929' and name 'vitis_hls'
+12/10/25 11:07:51: KERNEL_SVC: creating session with uuid: 'e2981e83-668b-4e5b-9dde-61724fec8929' and name 'vitis_hls'
+12/10/25 11:07:51: GUIDANCE_SMGR: creating guidance session with uuid: 'e2981e83-668b-4e5b-9dde-61724fec8929' and name 'vitis_hls'
+12/10/25 11:08:53: STOP_SERVER received, server token: c694224e-dd6c-4ff0-a392-6201b7bacf09, passed token: c694224e-dd6c-4ff0-a392-6201b7bacf09
+12/10/25 11:08:53: Socket received request to stop server.
+12/10/25 11:08:53: Dispatch Server: do_await_stop
+12/10/25 11:08:53: SERVER: destructor for server bound to port 33978
+12/10/25 11:08:54: Server exiting with status 0.
+12/10/25 11:08:54: Closing log file.

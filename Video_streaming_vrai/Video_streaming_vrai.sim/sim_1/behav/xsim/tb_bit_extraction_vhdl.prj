@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../source/bit_extraction.vhd" \
+"../../../../Video_Strem_Processing.srcs/sim_1/new/tb_bit_extraction.vhd" \
+
+# Do not sort compile order
+nosort

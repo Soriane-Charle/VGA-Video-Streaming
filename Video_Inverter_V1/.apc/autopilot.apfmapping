@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="inverter.cpp" path="C:\Users\jm134934\Desktop\video_stream-processing\Video_Inverter\inverter.cpp"/>
+  </source>
+  <testbench>
+    <originFiles name="tb_inverter_video.cpp" path="C:\Users\jm134934\Desktop\video_stream-processing\Video_Inverter\tb_inverter_video.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

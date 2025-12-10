@@ -1,0 +1,89 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Wed Nov 19 17:35:58 2025
+| Host         : PT-PC-E0214W running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file bd_0_wrapper_control_sets_placed.rpt
+| Design       : bd_0_wrapper
+| Device       : xc7z020
+-----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    11 |
+|    Minimum number of control sets                        |    11 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    23 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    11 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     2 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     4 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              42 |           17 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              60 |           20 |
+| Yes          | No                    | No                     |              56 |           22 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              59 |           10 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+-----------------------------------------------------------------------------------+---------------------------------------------------------+------------------+----------------+--------------+
+| Clock Signal |                                   Enable Signal                                   |                     Set/Reset Signal                    | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+-----------------------------------------------------------------------------------+---------------------------------------------------------+------------------+----------------+--------------+
+|  ap_clk      | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/ar_hs                                       |                                                         |                3 |              5 |         1.67 |
+|  ap_clk      | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/waddr                                       |                                                         |                2 |              5 |         2.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_m_axis_video_V_data_V_U/B_V_data_1_load_B      |                                                         |                2 |              8 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_m_axis_video_V_data_V_U/B_V_data_1_load_A      |                                                         |                2 |              8 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_s_axis_video_V_data_V_U/B_V_data_1_load_A      |                                                         |                2 |              8 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_s_axis_video_V_data_V_U/B_V_data_1_load_B      |                                                         |                3 |              8 |         2.67 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_m_axis_video_V_data_V_U/pix_in_dest_V_reg_2190 |                                                         |                8 |             14 |         1.75 |
+|  ap_clk      | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/ar_hs                                       | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/rdata[31]_i_1_n_0 |                4 |             27 |         6.75 |
+|  ap_clk      | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/int_VidOrig_nVideoInv[31]_i_1_n_0           | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/ap_rst_n_inv      |                6 |             32 |         5.33 |
+|  ap_clk      |                                                                                   |                                                         |               17 |             42 |         2.47 |
+|  ap_clk      |                                                                                   | bd_0_i/hls_inst/inst/CTRL_BUS_s_axi_U/ap_rst_n_inv      |               20 |             60 |         3.00 |
++--------------+-----------------------------------------------------------------------------------+---------------------------------------------------------+------------------+----------------+--------------+
+
+

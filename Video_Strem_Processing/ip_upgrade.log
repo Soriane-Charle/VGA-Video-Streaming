@@ -1,0 +1,338 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_xlconstant_1_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of VGA_source_bd_xlconstant_1_0 (xilinx.com:ip:xlconstant:1.1) from (Rev. 6) to (Rev. 7)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_xlconstant_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of VGA_source_bd_xlconstant_0_0 (xilinx.com:ip:xlconstant:1.1) from (Rev. 6) to (Rev. 7)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_v_vid_in_axi4s_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of VGA_source_bd_v_vid_in_axi4s_0_0 from xilinx.com:ip:v_vid_in_axi4s:4.0 (Rev. 9) to xilinx.com:ip:v_vid_in_axi4s:5.0 (Rev. 2)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_v_tc_0_1'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of VGA_source_bd_v_tc_0_1 (xilinx.com:ip:v_tc:6.2) to (Rev. 5)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'VGA_source_bd_v_tc_0_1'. These changes may impact your design.
+
+
+-Upgrade has added port 'sof_state'
+
+
+3. Customization warnings
+-------------------------
+
+An attempt to modify the value of disabled parameter 'GEN_F0_VSYNC_HSTART' from '656' to '695' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F0_VSYNC_HEND' from '656' to '695' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F0_VBLANK_HSTART' from '656' to '640' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F0_VBLANK_HEND' from '656' to '640' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F1_VSYNC_HSTART' from '656' to '695' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F1_VSYNC_HEND' from '656' to '695' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F1_VBLANK_HSTART' from '656' to '640' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+An attempt to modify the value of disabled parameter 'GEN_F1_VBLANK_HEND' from '656' to '640' has been ignored for IP 'VGA_source_bd_v_tc_0_1'
+
+
+4. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:v_tc:6.2 -user_name VGA_source_bd_v_tc_0_1
+set_property -dict "\
+  CONFIG.C_FAMILY {virtex7} \
+  CONFIG.Component_Name {VGA_source_bd_v_tc_0_1} \
+  CONFIG.DET_FIELDID_EN {false} \
+  CONFIG.FSYNC_HSTART0 {0} \
+  CONFIG.FSYNC_HSTART1 {0} \
+  CONFIG.FSYNC_HSTART10 {0} \
+  CONFIG.FSYNC_HSTART11 {0} \
+  CONFIG.FSYNC_HSTART12 {0} \
+  CONFIG.FSYNC_HSTART13 {0} \
+  CONFIG.FSYNC_HSTART14 {0} \
+  CONFIG.FSYNC_HSTART15 {0} \
+  CONFIG.FSYNC_HSTART2 {0} \
+  CONFIG.FSYNC_HSTART3 {0} \
+  CONFIG.FSYNC_HSTART4 {0} \
+  CONFIG.FSYNC_HSTART5 {0} \
+  CONFIG.FSYNC_HSTART6 {0} \
+  CONFIG.FSYNC_HSTART7 {0} \
+  CONFIG.FSYNC_HSTART8 {0} \
+  CONFIG.FSYNC_HSTART9 {0} \
+  CONFIG.FSYNC_VSTART0 {0} \
+  CONFIG.FSYNC_VSTART1 {0} \
+  CONFIG.FSYNC_VSTART10 {0} \
+  CONFIG.FSYNC_VSTART11 {0} \
+  CONFIG.FSYNC_VSTART12 {0} \
+  CONFIG.FSYNC_VSTART13 {0} \
+  CONFIG.FSYNC_VSTART14 {0} \
+  CONFIG.FSYNC_VSTART15 {0} \
+  CONFIG.FSYNC_VSTART2 {0} \
+  CONFIG.FSYNC_VSTART3 {0} \
+  CONFIG.FSYNC_VSTART4 {0} \
+  CONFIG.FSYNC_VSTART5 {0} \
+  CONFIG.FSYNC_VSTART6 {0} \
+  CONFIG.FSYNC_VSTART7 {0} \
+  CONFIG.FSYNC_VSTART8 {0} \
+  CONFIG.FSYNC_VSTART9 {0} \
+  CONFIG.GEN_ACHROMA_POLARITY {High} \
+  CONFIG.GEN_AVIDEO_POLARITY {High} \
+  CONFIG.GEN_CPARITY {0} \
+  CONFIG.GEN_F0_VBLANK_HEND {640} \
+  CONFIG.GEN_F0_VBLANK_HSTART {640} \
+  CONFIG.GEN_F0_VFRAME_SIZE {525} \
+  CONFIG.GEN_F0_VSYNC_HEND {695} \
+  CONFIG.GEN_F0_VSYNC_HSTART {695} \
+  CONFIG.GEN_F0_VSYNC_VEND {491} \
+  CONFIG.GEN_F0_VSYNC_VSTART {489} \
+  CONFIG.GEN_F1_VBLANK_HEND {640} \
+  CONFIG.GEN_F1_VBLANK_HSTART {640} \
+  CONFIG.GEN_F1_VFRAME_SIZE {525} \
+  CONFIG.GEN_F1_VSYNC_HEND {695} \
+  CONFIG.GEN_F1_VSYNC_HSTART {695} \
+  CONFIG.GEN_F1_VSYNC_VEND {491} \
+  CONFIG.GEN_F1_VSYNC_VSTART {489} \
+  CONFIG.GEN_FIELDID_EN {false} \
+  CONFIG.GEN_FIELDID_POLARITY {High} \
+  CONFIG.GEN_HACTIVE_SIZE {640} \
+  CONFIG.GEN_HBLANK_POLARITY {High} \
+  CONFIG.GEN_HFRAME_SIZE {800} \
+  CONFIG.GEN_HSYNC_END {752} \
+  CONFIG.GEN_HSYNC_POLARITY {High} \
+  CONFIG.GEN_HSYNC_START {656} \
+  CONFIG.GEN_INTERLACED {false} \
+  CONFIG.GEN_VACTIVE_SIZE {480} \
+  CONFIG.GEN_VBLANK_POLARITY {High} \
+  CONFIG.GEN_VIDEO_FORMAT {RGB} \
+  CONFIG.GEN_VSYNC_POLARITY {High} \
+  CONFIG.HAS_AXI4_LITE {false} \
+  CONFIG.HAS_INTC_IF {false} \
+  CONFIG.INTERLACE_EN {false} \
+  CONFIG.SYNC_EN {false} \
+  CONFIG.VIDEO_MODE {480p} \
+  CONFIG.active_chroma_detection {false} \
+  CONFIG.active_chroma_generation {false} \
+  CONFIG.active_video_detection {true} \
+  CONFIG.active_video_generation {true} \
+  CONFIG.auto_generation_mode {false} \
+  CONFIG.clk_intf.ASSOCIATED_BUSIF {vtiming_in:vtiming_out} \
+  CONFIG.clk_intf.ASSOCIATED_CLKEN {clken} \
+  CONFIG.clk_intf.ASSOCIATED_RESET {resetn} \
+  CONFIG.clk_intf.CLK_DOMAIN {/clk_wiz_0_clk_out1} \
+  CONFIG.clk_intf.FREQ_HZ {25265957} \
+  CONFIG.clk_intf.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.clk_intf.INSERT_VIP {0} \
+  CONFIG.clk_intf.PHASE {0.0} \
+  CONFIG.clken_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.enable_detection {false} \
+  CONFIG.enable_generation {true} \
+  CONFIG.frame_syncs {1} \
+  CONFIG.horizontal_blank_detection {true} \
+  CONFIG.horizontal_blank_generation {true} \
+  CONFIG.horizontal_sync_detection {true} \
+  CONFIG.horizontal_sync_generation {true} \
+  CONFIG.max_clocks_per_line {4096} \
+  CONFIG.max_lines_per_frame {4096} \
+  CONFIG.resetn_intf.INSERT_VIP {0} \
+  CONFIG.resetn_intf.POLARITY {ACTIVE_LOW} \
+  CONFIG.vertical_blank_detection {true} \
+  CONFIG.vertical_blank_generation {true} \
+  CONFIG.vertical_sync_detection {true} \
+  CONFIG.vertical_sync_generation {true} " [get_ips VGA_source_bd_v_tc_0_1]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_v_axi4s_vid_out_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of VGA_source_bd_v_axi4s_vid_out_0_0 (xilinx.com:ip:v_axi4s_vid_out:4.0) from (Rev. 10) to (Rev. 15)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'VGA_source_bd_v_axi4s_vid_out_0_0'. These changes may impact your design.
+
+
+-Upgrade has added port 'sof_state_out'
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_rst_clk_wiz_0_107M_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of VGA_source_bd_rst_clk_wiz_0_107M_0 (xilinx.com:ip:proc_sys_reset:5.0 (Rev. 13)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_proc_sys_reset_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of VGA_source_bd_proc_sys_reset_0_0 (xilinx.com:ip:proc_sys_reset:5.0 (Rev. 13)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_clk_wiz_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of VGA_source_bd_clk_wiz_0_0 (xilinx.com:ip:clk_wiz:6.0) from (Rev. 5) to (Rev. 11)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec  8 20:21:50 2025
+| Host         : uBpret running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg484-1
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'VGA_source_bd_c_counter_binary_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of VGA_source_bd_c_counter_binary_0_0 (xilinx.com:ip:c_counter_binary:12.0) from (Rev. 14) to (Rev. 15)
+

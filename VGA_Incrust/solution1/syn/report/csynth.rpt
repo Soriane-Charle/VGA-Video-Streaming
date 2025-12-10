@@ -1,0 +1,150 @@
+
+
+================================================================
+== Synthesis Summary Report of 'Video_incrusion'
+================================================================
++ General Information: 
+    * Date:           Wed Dec 10 10:49:57 2025
+    * Version:        2022.2 (Build 3670227 on Oct 13 2022)
+    * Project:        VGA_Incrust
+    * Solution:       solution1 (Vivado IP Flow Target)
+    * Product family: zynq
+    * Target device:  xc7z020-clg484-1
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +---------------------------------------------+------+------+---------+--------+----------+---------+------+----------+------+----+-----------+----------+-----+
+    |                   Modules                   | Issue|      | Latency | Latency| Iteration|         | Trip |          |      |    |           |          |     |
+    |                   & Loops                   | Type | Slack| (cycles)|  (ns)  |  Latency | Interval| Count| Pipelined| BRAM | DSP|     FF    |    LUT   | URAM|
+    +---------------------------------------------+------+------+---------+--------+----------+---------+------+----------+------+----+-----------+----------+-----+
+    |+ Video_incrusion                            |     -|  0.54|        -|       -|         -|        -|     -|        no|     -|   -|  529 (~0%)|  960 (1%)|    -|
+    | + Video_incrusion_Pipeline_VITIS_LOOP_48_1  |     -|  0.54|        -|       -|         -|        -|     -|        no|     -|   -|  130 (~0%)|  663 (1%)|    -|
+    |  o VITIS_LOOP_48_1                          |     -|  7.30|        -|       -|         2|        1|     -|       yes|     -|   -|          -|         -|    -|
+    +---------------------------------------------+------+------+---------+--------+----------+---------+------+----------+------+----+-----------+----------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++------------+------------+---------------+--------+----------+
+| Interface  | Data Width | Address Width | Offset | Register |
++------------+------------+---------------+--------+----------+
+| s_axi_CTRL | 32         | 5             | 16     | 0        |
++------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface  | Register | Offset | Width | Access | Description                      | Bit Fields                                                           |
++------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_CTRL | CTRL     | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_CTRL | GIER     | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_CTRL | IP_IER   | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_CTRL | IP_ISR   | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_CTRL | binome   | 0x10   | 32    | W      | Data signal of binome            |                                                                      |
+| s_axi_CTRL | enable   | 0x18   | 32    | W      | Data signal of enable            |                                                                      |
++------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* AXIS
++-----------+---------------+-------+-------+-----+-------+-------+--------+-------+-------+--------+
+| Interface | Register Mode | TDATA | TDEST | TID | TKEEP | TLAST | TREADY | TSTRB | TUSER | TVALID |
++-----------+---------------+-------+-------+-----+-------+-------+--------+-------+-------+--------+
+| axis_in   | both          | 8     | 1     | 1   | 1     | 1     | 1      | 1     | 1     | 1      |
+| axis_out  | both          | 8     | 1     | 1   | 1     | 1     | 1      | 1     | 1     | 1      |
++-----------+---------------+-------+-------+-----+-------+-------+--------+-------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+--------------------------------------------+
+| Argument | Direction | Datatype                                   |
++----------+-----------+--------------------------------------------+
+| axis_in  | in        | stream<hls::axis<ap_uint<8>, 1, 1, 1>, 0>& |
+| axis_out | out       | stream<hls::axis<ap_uint<8>, 1, 1, 1>, 0>& |
+| binome   | in        | ap_uint<8>                                 |
+| enable   | in        | bool                                       |
++----------+-----------+--------------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+-----------+----------------------------------+
+| Argument | HW Interface | HW Type   | HW Info                          |
++----------+--------------+-----------+----------------------------------+
+| axis_in  | axis_in      | interface |                                  |
+| axis_out | axis_out     | interface |                                  |
+| binome   | s_axi_CTRL   | register  | name=binome offset=0x10 range=32 |
+| enable   | s_axi_CTRL   | register  | name=enable offset=0x18 range=32 |
++----------+--------------+-----------+----------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+  No burst in design
+
+================================================================
+== Bind Op Report
+================================================================
++---------------------------------------------+-----+--------+-----------+-----+--------+---------+
+| Name                                        | DSP | Pragma | Variable  | Op  | Impl   | Latency |
++---------------------------------------------+-----+--------+-----------+-----+--------+---------+
+| + Video_incrusion                           | 0   |        |           |     |        |         |
+|   mul_8ns_10ns_17_1_1_U25                   | -   |        | mul       | mul | auto   | 0       |
+|   sub_ln79_fu_224_p2                        | -   |        | sub_ln79  | sub | fabric | 0       |
+|   sub_ln89_fu_242_p2                        | -   |        | sub_ln89  | sub | fabric | 0       |
+|  + Video_incrusion_Pipeline_VITIS_LOOP_48_1 | 0   |        |           |     |        |         |
+|    fy_fu_385_p2                             | -   |        | fy        | add | fabric | 0       |
+|    add_ln79_fu_391_p2                       | -   |        | add_ln79  | add | fabric | 0       |
+|    add_ln89_fu_401_p2                       | -   |        | add_ln89  | add | fabric | 0       |
+|    sub_ln80_fu_494_p2                       | -   |        | sub_ln80  | sub | fabric | 0       |
+|    sub_ln90_fu_541_p2                       | -   |        | sub_ln90  | sub | fabric | 0       |
+|    add_ln107_fu_411_p2                      | -   |        | add_ln107 | add | fabric | 0       |
+|    add_ln109_fu_610_p2                      | -   |        | add_ln109 | add | fabric | 0       |
++---------------------------------------------+-----+--------+-----------+-----+--------+---------+
+
+
+================================================================
+== Bind Storage Report
+================================================================
++---------------------------------------------+------+------+--------+----------+---------+------+---------+
+| Name                                        | BRAM | URAM | Pragma | Variable | Storage | Impl | Latency |
++---------------------------------------------+------+------+--------+----------+---------+------+---------+
+| + Video_incrusion                           | 0    | 0    |        |          |         |      |         |
+|  + Video_incrusion_Pipeline_VITIS_LOOP_48_1 | 0    | 0    |        |          |         |      |         |
+|    font5x7_U                                | -    | -    |        | font5x7  | rom_2p  | auto | 1       |
++---------------------------------------------+------+------+--------+----------+---------+------+---------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+-----------------------------------+---------------------------------------------------------------+
+| Type      | Options                           | Location                                                      |
++-----------+-----------------------------------+---------------------------------------------------------------+
+| interface | axis port=axis_in                 | VGA_Incrust/Video_Incrust.cpp:33 in video_incrusion, axis_in  |
+| interface | axis port=axis_out                | VGA_Incrust/Video_Incrust.cpp:34 in video_incrusion, axis_out |
+| interface | s_axilite port=binome bundle=CTRL | VGA_Incrust/Video_Incrust.cpp:35 in video_incrusion, binome   |
+| interface | s_axilite port=enable bundle=CTRL | VGA_Incrust/Video_Incrust.cpp:36 in video_incrusion, enable   |
+| interface | s_axilite port=return bundle=CTRL | VGA_Incrust/Video_Incrust.cpp:37 in video_incrusion, return   |
+| reset     | variable=x                        | VGA_Incrust/Video_Incrust.cpp:45 in video_incrusion, x        |
+| reset     | variable=y                        | VGA_Incrust/Video_Incrust.cpp:46 in video_incrusion, y        |
+| pipeline  | II=1                              | VGA_Incrust/Video_Incrust.cpp:49 in video_incrusion           |
++-----------+-----------------------------------+---------------------------------------------------------------+
+
+

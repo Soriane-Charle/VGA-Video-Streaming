@@ -1,0 +1,1028 @@
+
+
+================================================================
+== Vitis HLS Report for 'AXI_inverter'
+================================================================
+* Date:           Wed Nov 19 17:12:46 2025
+
+* Version:        2020.1 (Build 2902540 on Wed May 27 20:16:15 MDT 2020)
+* Project:        Video_Inverter
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg484-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  | 10.00 ns | 1.248 ns |   2.70 ns  |
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        ?|        ?|         ?|         ?|    ?|    ?|   none  |
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_24_1  |        ?|        ?|         3|          1|          1|     ?|    yes   |
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 3
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 5
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 3, States = { 2 3 4 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 5 3 
+3 --> 4 
+4 --> 2 
+5 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%spectopmodule_ln0 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_6"   --->   Operation 6 'spectopmodule' 'spectopmodule_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %s_axis_video_V_data_V, i1 %s_axis_video_V_keep_V, i1 %s_axis_video_V_strb_V, i1 %s_axis_video_V_user_V, i1 %s_axis_video_V_last_V, i1 %s_axis_video_V_id_V, i1 %s_axis_video_V_dest_V, void @empty, i32, i32, void @empty_0, i32, i32, void @empty_1, void @empty_1, void @empty_1, i32, i32, i32, i32, void @empty_1, void @empty_1"   --->   Operation 7 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i8 %s_axis_video_V_data_V"   --->   Operation 8 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %s_axis_video_V_keep_V"   --->   Operation 9 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %s_axis_video_V_strb_V"   --->   Operation 10 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %s_axis_video_V_user_V"   --->   Operation 11 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %s_axis_video_V_last_V"   --->   Operation 12 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %s_axis_video_V_id_V"   --->   Operation 13 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %s_axis_video_V_dest_V"   --->   Operation 14 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %m_axis_video_V_data_V, i1 %m_axis_video_V_keep_V, i1 %m_axis_video_V_strb_V, i1 %m_axis_video_V_user_V, i1 %m_axis_video_V_last_V, i1 %m_axis_video_V_id_V, i1 %m_axis_video_V_dest_V, void @empty, i32, i32, void @empty_0, i32, i32, void @empty_1, void @empty_1, void @empty_1, i32, i32, i32, i32, void @empty_1, void @empty_1"   --->   Operation 15 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i8 %m_axis_video_V_data_V"   --->   Operation 16 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %m_axis_video_V_keep_V"   --->   Operation 17 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %m_axis_video_V_strb_V"   --->   Operation 18 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %m_axis_video_V_user_V"   --->   Operation 19 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %m_axis_video_V_last_V"   --->   Operation 20 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %m_axis_video_V_id_V"   --->   Operation 21 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %m_axis_video_V_dest_V"   --->   Operation 22 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %VidOrig_nVideoInv"   --->   Operation 23 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (1.00ns)   --->   "%VidOrig_nVideoInv_read = read i32 @_ssdm_op_Read.s_axilite.i32, i32 %VidOrig_nVideoInv"   --->   Operation 24 'read' 'VidOrig_nVideoInv_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 56 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%empty = trunc i32 %VidOrig_nVideoInv_read"   --->   Operation 25 'trunc' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %VidOrig_nVideoInv, void @empty_2, i32, i32, void @empty_1, i32, i32, void @empty_3, void @empty_4, void @empty_1, i32, i32, i32, i32, void @empty_1, void @empty_1"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %VidOrig_nVideoInv, void @empty_5, i32, i32, void @empty_1, i32, i32, void @empty_1, void @empty_1, void @empty_1, i32, i32, i32, i32, void @empty_1, void @empty_1"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32, void @empty_2, i32, i32, void @empty_1, i32, i32, void @empty_3, void @empty_1, void @empty_1, i32, i32, i32, i32, void @empty_1, void @empty_1"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%br_ln24 = br void" [Video_Inverter/inverter.cpp:24]   --->   Operation 29 'br' 'br_ln24' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 1.24>
+ST_2 : Operation 30 [1/1] (0.00ns)   --->   "%tmp = nbreadreq i1 @_ssdm_op_NbReadReq.axis.i8P.i1P.i1P.i1P.i1P.i1P.i1P, i8 %s_axis_video_V_data_V, i1 %s_axis_video_V_keep_V, i1 %s_axis_video_V_strb_V, i1 %s_axis_video_V_user_V, i1 %s_axis_video_V_last_V, i1 %s_axis_video_V_id_V, i1 %s_axis_video_V_dest_V, i32"   --->   Operation 30 'nbreadreq' 'tmp' <Predicate = true> <Delay = 0.00> <CoreInst = "axis">   --->   Core 57 'axis' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : >
+ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%br_ln24 = br i1 %tmp, void, void %bb" [Video_Inverter/inverter.cpp:24]   --->   Operation 31 'br' 'br_ln24' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%empty_16 = read i14 @_ssdm_op_Read.axis.volatile.i8P.i1P.i1P.i1P.i1P.i1P.i1P, i8 %s_axis_video_V_data_V, i1 %s_axis_video_V_keep_V, i1 %s_axis_video_V_strb_V, i1 %s_axis_video_V_user_V, i1 %s_axis_video_V_last_V, i1 %s_axis_video_V_id_V, i1 %s_axis_video_V_dest_V, i1 %tmp"   --->   Operation 32 'read' 'empty_16' <Predicate = (tmp)> <Delay = 0.00> <CoreInst = "axis">   --->   Core 57 'axis' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : >
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%pix_in_data_V = extractvalue i14 %empty_16"   --->   Operation 33 'extractvalue' 'pix_in_data_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%pix_in_keep_V = extractvalue i14 %empty_16"   --->   Operation 34 'extractvalue' 'pix_in_keep_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%pix_in_strb_V = extractvalue i14 %empty_16"   --->   Operation 35 'extractvalue' 'pix_in_strb_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%pix_in_user_V = extractvalue i14 %empty_16"   --->   Operation 36 'extractvalue' 'pix_in_user_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%pix_in_last_V = extractvalue i14 %empty_16"   --->   Operation 37 'extractvalue' 'pix_in_last_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%pix_in_id_V = extractvalue i14 %empty_16"   --->   Operation 38 'extractvalue' 'pix_in_id_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%pix_in_dest_V = extractvalue i14 %empty_16"   --->   Operation 39 'extractvalue' 'pix_in_dest_V' <Predicate = (tmp)> <Delay = 0.00>
+ST_2 : Operation 40 [1/1] (0.00ns) (grouped into LUT with out node tmp_data_V)   --->   "%pix_out_data_V = xor i8 %pix_in_data_V, i8"   --->   Operation 40 'xor' 'pix_out_data_V' <Predicate = (tmp & empty)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 12 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 41 [1/1] (1.24ns) (out node of the LUT)   --->   "%tmp_data_V = select i1 %empty, i8 %pix_out_data_V, i8 %pix_in_data_V" [Video_Inverter/inverter.cpp:32]   --->   Operation 41 'select' 'tmp_data_V' <Predicate = (tmp)> <Delay = 1.24> <CoreInst = "Sel">   --->   Core 11 'Sel' <Latency = 0> <II = 1> <Delay = 1.24> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 42 [2/2] (0.00ns)   --->   "%write_ln431 = write void @_ssdm_op_Write.axis.volatile.i8P.i1P.i1P.i1P.i1P.i1P.i1P, i8 %m_axis_video_V_data_V, i1 %m_axis_video_V_keep_V, i1 %m_axis_video_V_strb_V, i1 %m_axis_video_V_user_V, i1 %m_axis_video_V_last_V, i1 %m_axis_video_V_id_V, i1 %m_axis_video_V_dest_V, i8 %tmp_data_V, i1 %pix_in_keep_V, i1 %pix_in_strb_V, i1 %pix_in_user_V, i1 %pix_in_last_V, i1 %pix_in_id_V, i1 %pix_in_dest_V"   --->   Operation 42 'write' 'write_ln431' <Predicate = true> <Delay = 0.00> <CoreInst = "axis">   --->   Core 57 'axis' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : >
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 43 [1/1] (0.00ns)   --->   "%specpipeline_ln0 = specpipeline void @_ssdm_op_SpecPipeline, i32, i32, i32, i32, void @empty_1"   --->   Operation 43 'specpipeline' 'specpipeline_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 44 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @empty_7"   --->   Operation 44 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 45 [1/2] (0.00ns)   --->   "%write_ln431 = write void @_ssdm_op_Write.axis.volatile.i8P.i1P.i1P.i1P.i1P.i1P.i1P, i8 %m_axis_video_V_data_V, i1 %m_axis_video_V_keep_V, i1 %m_axis_video_V_strb_V, i1 %m_axis_video_V_user_V, i1 %m_axis_video_V_last_V, i1 %m_axis_video_V_id_V, i1 %m_axis_video_V_dest_V, i8 %tmp_data_V, i1 %pix_in_keep_V, i1 %pix_in_strb_V, i1 %pix_in_user_V, i1 %pix_in_last_V, i1 %pix_in_id_V, i1 %pix_in_dest_V"   --->   Operation 45 'write' 'write_ln431' <Predicate = true> <Delay = 0.00> <CoreInst = "axis">   --->   Core 57 'axis' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : >
+ST_4 : Operation 46 [1/1] (0.00ns)   --->   "%br_ln24 = br void" [Video_Inverter/inverter.cpp:24]   --->   Operation 46 'br' 'br_ln24' <Predicate = true> <Delay = 0.00>
+
+State 5 <SV = 2> <Delay = 0.00>
+ST_5 : Operation 47 [1/1] (0.00ns)   --->   "%ret_ln48 = ret" [Video_Inverter/inverter.cpp:48]   --->   Operation 47 'ret' 'ret_ln48' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 1
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ s_axis_video_V_data_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ s_axis_video_V_keep_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ s_axis_video_V_strb_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ s_axis_video_V_user_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ s_axis_video_V_last_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ s_axis_video_V_id_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ s_axis_video_V_dest_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_data_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_keep_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_strb_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_user_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_last_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_id_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ m_axis_video_V_dest_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ VidOrig_nVideoInv]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+spectopmodule_ln0      (spectopmodule) [ 000000]
+specinterface_ln0      (specinterface) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specinterface_ln0      (specinterface) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+specbitsmap_ln0        (specbitsmap  ) [ 000000]
+VidOrig_nVideoInv_read (read         ) [ 000000]
+empty                  (trunc        ) [ 001110]
+specinterface_ln0      (specinterface) [ 000000]
+specinterface_ln0      (specinterface) [ 000000]
+specinterface_ln0      (specinterface) [ 000000]
+br_ln24                (br           ) [ 000000]
+tmp                    (nbreadreq    ) [ 001110]
+br_ln24                (br           ) [ 000000]
+empty_16               (read         ) [ 000000]
+pix_in_data_V          (extractvalue ) [ 000000]
+pix_in_keep_V          (extractvalue ) [ 001110]
+pix_in_strb_V          (extractvalue ) [ 001110]
+pix_in_user_V          (extractvalue ) [ 001110]
+pix_in_last_V          (extractvalue ) [ 001110]
+pix_in_id_V            (extractvalue ) [ 001110]
+pix_in_dest_V          (extractvalue ) [ 001110]
+pix_out_data_V         (xor          ) [ 000000]
+tmp_data_V             (select       ) [ 001110]
+specpipeline_ln0       (specpipeline ) [ 000000]
+specloopname_ln0       (specloopname ) [ 000000]
+write_ln431            (write        ) [ 000000]
+br_ln24                (br           ) [ 000000]
+ret_ln48               (ret          ) [ 000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="s_axis_video_V_data_V">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_data_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="s_axis_video_V_keep_V">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_keep_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="s_axis_video_V_strb_V">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_strb_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="s_axis_video_V_user_V">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_user_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="s_axis_video_V_last_V">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_last_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1000" name="s_axis_video_V_id_V">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_id_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1000" name="s_axis_video_V_dest_V">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="s_axis_video_V_dest_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1000" name="m_axis_video_V_data_V">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_data_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1000" name="m_axis_video_V_keep_V">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_keep_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1000" name="m_axis_video_V_strb_V">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_strb_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1000" name="m_axis_video_V_user_V">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_user_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1000" name="m_axis_video_V_last_V">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_last_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1000" name="m_axis_video_V_id_V">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_id_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1000" name="m_axis_video_V_dest_V">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="m_axis_video_V_dest_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1000" name="VidOrig_nVideoInv">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="VidOrig_nVideoInv"/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecTopModule"/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_6"/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_0"/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecBitsMap"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.s_axilite.i32"/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_3"/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_4"/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_5"/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1001" name="const_58">
+<pin_list>
+<pin id="59" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_NbReadReq.axis.i8P.i1P.i1P.i1P.i1P.i1P.i1P"/></StgValue>
+</bind>
+</comp>
+
+<comp id="60" class="1001" name="const_60">
+<pin_list>
+<pin id="61" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.axis.volatile.i8P.i1P.i1P.i1P.i1P.i1P.i1P"/></StgValue>
+</bind>
+</comp>
+
+<comp id="62" class="1001" name="const_62">
+<pin_list>
+<pin id="63" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="64" class="1001" name="const_64">
+<pin_list>
+<pin id="65" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Write.axis.volatile.i8P.i1P.i1P.i1P.i1P.i1P.i1P"/></StgValue>
+</bind>
+</comp>
+
+<comp id="66" class="1001" name="const_66">
+<pin_list>
+<pin id="67" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecPipeline"/></StgValue>
+</bind>
+</comp>
+
+<comp id="68" class="1001" name="const_68">
+<pin_list>
+<pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecLoopName"/></StgValue>
+</bind>
+</comp>
+
+<comp id="70" class="1001" name="const_70">
+<pin_list>
+<pin id="71" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_7"/></StgValue>
+</bind>
+</comp>
+
+<comp id="72" class="1004" name="VidOrig_nVideoInv_read_read_fu_72">
+<pin_list>
+<pin id="73" dir="0" index="0" bw="32" slack="0"/>
+<pin id="74" dir="0" index="1" bw="32" slack="0"/>
+<pin id="75" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="VidOrig_nVideoInv_read/1 "/>
+</bind>
+</comp>
+
+<comp id="78" class="1004" name="tmp_nbreadreq_fu_78">
+<pin_list>
+<pin id="79" dir="0" index="0" bw="1" slack="0"/>
+<pin id="80" dir="0" index="1" bw="8" slack="0"/>
+<pin id="81" dir="0" index="2" bw="1" slack="0"/>
+<pin id="82" dir="0" index="3" bw="1" slack="0"/>
+<pin id="83" dir="0" index="4" bw="1" slack="0"/>
+<pin id="84" dir="0" index="5" bw="1" slack="0"/>
+<pin id="85" dir="0" index="6" bw="1" slack="0"/>
+<pin id="86" dir="0" index="7" bw="1" slack="0"/>
+<pin id="87" dir="0" index="8" bw="1" slack="0"/>
+<pin id="88" dir="1" index="9" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="nbreadreq(1156) " fcode="nbreadreq"/>
+<opset="tmp/2 "/>
+</bind>
+</comp>
+
+<comp id="98" class="1004" name="empty_16_read_fu_98">
+<pin_list>
+<pin id="99" dir="0" index="0" bw="14" slack="0"/>
+<pin id="100" dir="0" index="1" bw="8" slack="0"/>
+<pin id="101" dir="0" index="2" bw="1" slack="0"/>
+<pin id="102" dir="0" index="3" bw="1" slack="0"/>
+<pin id="103" dir="0" index="4" bw="1" slack="0"/>
+<pin id="104" dir="0" index="5" bw="1" slack="0"/>
+<pin id="105" dir="0" index="6" bw="1" slack="0"/>
+<pin id="106" dir="0" index="7" bw="1" slack="0"/>
+<pin id="107" dir="1" index="8" bw="14" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="empty_16/2 "/>
+</bind>
+</comp>
+
+<comp id="116" class="1004" name="grp_write_fu_116">
+<pin_list>
+<pin id="117" dir="0" index="0" bw="0" slack="0"/>
+<pin id="118" dir="0" index="1" bw="8" slack="0"/>
+<pin id="119" dir="0" index="2" bw="1" slack="0"/>
+<pin id="120" dir="0" index="3" bw="1" slack="0"/>
+<pin id="121" dir="0" index="4" bw="1" slack="0"/>
+<pin id="122" dir="0" index="5" bw="1" slack="0"/>
+<pin id="123" dir="0" index="6" bw="1" slack="0"/>
+<pin id="124" dir="0" index="7" bw="1" slack="0"/>
+<pin id="125" dir="0" index="8" bw="8" slack="1"/>
+<pin id="126" dir="0" index="9" bw="1" slack="1"/>
+<pin id="127" dir="0" index="10" bw="1" slack="1"/>
+<pin id="128" dir="0" index="11" bw="1" slack="1"/>
+<pin id="129" dir="0" index="12" bw="1" slack="1"/>
+<pin id="130" dir="0" index="13" bw="1" slack="1"/>
+<pin id="131" dir="0" index="14" bw="1" slack="1"/>
+<pin id="132" dir="1" index="15" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="write(1151) " fcode="write"/>
+<opset="write_ln431/3 "/>
+</bind>
+</comp>
+
+<comp id="141" class="1004" name="empty_fu_141">
+<pin_list>
+<pin id="142" dir="0" index="0" bw="32" slack="0"/>
+<pin id="143" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="trunc(33) " fcode="trunc"/>
+<opset="empty/1 "/>
+</bind>
+</comp>
+
+<comp id="145" class="1004" name="pix_in_data_V_fu_145">
+<pin_list>
+<pin id="146" dir="0" index="0" bw="14" slack="0"/>
+<pin id="147" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_data_V/2 "/>
+</bind>
+</comp>
+
+<comp id="149" class="1004" name="pix_in_keep_V_fu_149">
+<pin_list>
+<pin id="150" dir="0" index="0" bw="14" slack="0"/>
+<pin id="151" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_keep_V/2 "/>
+</bind>
+</comp>
+
+<comp id="153" class="1004" name="pix_in_strb_V_fu_153">
+<pin_list>
+<pin id="154" dir="0" index="0" bw="14" slack="0"/>
+<pin id="155" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_strb_V/2 "/>
+</bind>
+</comp>
+
+<comp id="157" class="1004" name="pix_in_user_V_fu_157">
+<pin_list>
+<pin id="158" dir="0" index="0" bw="14" slack="0"/>
+<pin id="159" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_user_V/2 "/>
+</bind>
+</comp>
+
+<comp id="161" class="1004" name="pix_in_last_V_fu_161">
+<pin_list>
+<pin id="162" dir="0" index="0" bw="14" slack="0"/>
+<pin id="163" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_last_V/2 "/>
+</bind>
+</comp>
+
+<comp id="165" class="1004" name="pix_in_id_V_fu_165">
+<pin_list>
+<pin id="166" dir="0" index="0" bw="14" slack="0"/>
+<pin id="167" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_id_V/2 "/>
+</bind>
+</comp>
+
+<comp id="169" class="1004" name="pix_in_dest_V_fu_169">
+<pin_list>
+<pin id="170" dir="0" index="0" bw="14" slack="0"/>
+<pin id="171" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opcode="extractvalue(56) " fcode="extractvalue"/>
+<opset="pix_in_dest_V/2 "/>
+</bind>
+</comp>
+
+<comp id="173" class="1004" name="pix_out_data_V_fu_173">
+<pin_list>
+<pin id="174" dir="0" index="0" bw="8" slack="0"/>
+<pin id="175" dir="0" index="1" bw="1" slack="0"/>
+<pin id="176" dir="1" index="2" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="xor(25) " fcode="xor"/>
+<opset="pix_out_data_V/2 "/>
+</bind>
+</comp>
+
+<comp id="179" class="1004" name="tmp_data_V_fu_179">
+<pin_list>
+<pin id="180" dir="0" index="0" bw="1" slack="1"/>
+<pin id="181" dir="0" index="1" bw="8" slack="0"/>
+<pin id="182" dir="0" index="2" bw="8" slack="0"/>
+<pin id="183" dir="1" index="3" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="select(49) " fcode="select"/>
+<opset="tmp_data_V/2 "/>
+</bind>
+</comp>
+
+<comp id="186" class="1005" name="empty_reg_186">
+<pin_list>
+<pin id="187" dir="0" index="0" bw="1" slack="1"/>
+<pin id="188" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="empty "/>
+</bind>
+</comp>
+
+<comp id="194" class="1005" name="pix_in_keep_V_reg_194">
+<pin_list>
+<pin id="195" dir="0" index="0" bw="1" slack="1"/>
+<pin id="196" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="pix_in_keep_V "/>
+</bind>
+</comp>
+
+<comp id="199" class="1005" name="pix_in_strb_V_reg_199">
+<pin_list>
+<pin id="200" dir="0" index="0" bw="1" slack="1"/>
+<pin id="201" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="pix_in_strb_V "/>
+</bind>
+</comp>
+
+<comp id="204" class="1005" name="pix_in_user_V_reg_204">
+<pin_list>
+<pin id="205" dir="0" index="0" bw="1" slack="1"/>
+<pin id="206" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="pix_in_user_V "/>
+</bind>
+</comp>
+
+<comp id="209" class="1005" name="pix_in_last_V_reg_209">
+<pin_list>
+<pin id="210" dir="0" index="0" bw="1" slack="1"/>
+<pin id="211" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="pix_in_last_V "/>
+</bind>
+</comp>
+
+<comp id="214" class="1005" name="pix_in_id_V_reg_214">
+<pin_list>
+<pin id="215" dir="0" index="0" bw="1" slack="1"/>
+<pin id="216" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="pix_in_id_V "/>
+</bind>
+</comp>
+
+<comp id="219" class="1005" name="pix_in_dest_V_reg_219">
+<pin_list>
+<pin id="220" dir="0" index="0" bw="1" slack="1"/>
+<pin id="221" dir="1" index="1" bw="1" slack="1"/>
+</pin_list>
+<bind>
+<opset="pix_in_dest_V "/>
+</bind>
+</comp>
+
+<comp id="224" class="1005" name="tmp_data_V_reg_224">
+<pin_list>
+<pin id="225" dir="0" index="0" bw="8" slack="1"/>
+<pin id="226" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="tmp_data_V "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="76"><net_src comp="48" pin="0"/><net_sink comp="72" pin=0"/></net>
+
+<net id="77"><net_src comp="28" pin="0"/><net_sink comp="72" pin=1"/></net>
+
+<net id="89"><net_src comp="58" pin="0"/><net_sink comp="78" pin=0"/></net>
+
+<net id="90"><net_src comp="0" pin="0"/><net_sink comp="78" pin=1"/></net>
+
+<net id="91"><net_src comp="2" pin="0"/><net_sink comp="78" pin=2"/></net>
+
+<net id="92"><net_src comp="4" pin="0"/><net_sink comp="78" pin=3"/></net>
+
+<net id="93"><net_src comp="6" pin="0"/><net_sink comp="78" pin=4"/></net>
+
+<net id="94"><net_src comp="8" pin="0"/><net_sink comp="78" pin=5"/></net>
+
+<net id="95"><net_src comp="10" pin="0"/><net_sink comp="78" pin=6"/></net>
+
+<net id="96"><net_src comp="12" pin="0"/><net_sink comp="78" pin=7"/></net>
+
+<net id="97"><net_src comp="38" pin="0"/><net_sink comp="78" pin=8"/></net>
+
+<net id="108"><net_src comp="60" pin="0"/><net_sink comp="98" pin=0"/></net>
+
+<net id="109"><net_src comp="0" pin="0"/><net_sink comp="98" pin=1"/></net>
+
+<net id="110"><net_src comp="2" pin="0"/><net_sink comp="98" pin=2"/></net>
+
+<net id="111"><net_src comp="4" pin="0"/><net_sink comp="98" pin=3"/></net>
+
+<net id="112"><net_src comp="6" pin="0"/><net_sink comp="98" pin=4"/></net>
+
+<net id="113"><net_src comp="8" pin="0"/><net_sink comp="98" pin=5"/></net>
+
+<net id="114"><net_src comp="10" pin="0"/><net_sink comp="98" pin=6"/></net>
+
+<net id="115"><net_src comp="12" pin="0"/><net_sink comp="98" pin=7"/></net>
+
+<net id="133"><net_src comp="64" pin="0"/><net_sink comp="116" pin=0"/></net>
+
+<net id="134"><net_src comp="14" pin="0"/><net_sink comp="116" pin=1"/></net>
+
+<net id="135"><net_src comp="16" pin="0"/><net_sink comp="116" pin=2"/></net>
+
+<net id="136"><net_src comp="18" pin="0"/><net_sink comp="116" pin=3"/></net>
+
+<net id="137"><net_src comp="20" pin="0"/><net_sink comp="116" pin=4"/></net>
+
+<net id="138"><net_src comp="22" pin="0"/><net_sink comp="116" pin=5"/></net>
+
+<net id="139"><net_src comp="24" pin="0"/><net_sink comp="116" pin=6"/></net>
+
+<net id="140"><net_src comp="26" pin="0"/><net_sink comp="116" pin=7"/></net>
+
+<net id="144"><net_src comp="72" pin="2"/><net_sink comp="141" pin=0"/></net>
+
+<net id="148"><net_src comp="98" pin="8"/><net_sink comp="145" pin=0"/></net>
+
+<net id="152"><net_src comp="98" pin="8"/><net_sink comp="149" pin=0"/></net>
+
+<net id="156"><net_src comp="98" pin="8"/><net_sink comp="153" pin=0"/></net>
+
+<net id="160"><net_src comp="98" pin="8"/><net_sink comp="157" pin=0"/></net>
+
+<net id="164"><net_src comp="98" pin="8"/><net_sink comp="161" pin=0"/></net>
+
+<net id="168"><net_src comp="98" pin="8"/><net_sink comp="165" pin=0"/></net>
+
+<net id="172"><net_src comp="98" pin="8"/><net_sink comp="169" pin=0"/></net>
+
+<net id="177"><net_src comp="145" pin="1"/><net_sink comp="173" pin=0"/></net>
+
+<net id="178"><net_src comp="62" pin="0"/><net_sink comp="173" pin=1"/></net>
+
+<net id="184"><net_src comp="173" pin="2"/><net_sink comp="179" pin=1"/></net>
+
+<net id="185"><net_src comp="145" pin="1"/><net_sink comp="179" pin=2"/></net>
+
+<net id="189"><net_src comp="141" pin="1"/><net_sink comp="186" pin=0"/></net>
+
+<net id="190"><net_src comp="186" pin="1"/><net_sink comp="179" pin=0"/></net>
+
+<net id="197"><net_src comp="149" pin="1"/><net_sink comp="194" pin=0"/></net>
+
+<net id="198"><net_src comp="194" pin="1"/><net_sink comp="116" pin=9"/></net>
+
+<net id="202"><net_src comp="153" pin="1"/><net_sink comp="199" pin=0"/></net>
+
+<net id="203"><net_src comp="199" pin="1"/><net_sink comp="116" pin=10"/></net>
+
+<net id="207"><net_src comp="157" pin="1"/><net_sink comp="204" pin=0"/></net>
+
+<net id="208"><net_src comp="204" pin="1"/><net_sink comp="116" pin=11"/></net>
+
+<net id="212"><net_src comp="161" pin="1"/><net_sink comp="209" pin=0"/></net>
+
+<net id="213"><net_src comp="209" pin="1"/><net_sink comp="116" pin=12"/></net>
+
+<net id="217"><net_src comp="165" pin="1"/><net_sink comp="214" pin=0"/></net>
+
+<net id="218"><net_src comp="214" pin="1"/><net_sink comp="116" pin=13"/></net>
+
+<net id="222"><net_src comp="169" pin="1"/><net_sink comp="219" pin=0"/></net>
+
+<net id="223"><net_src comp="219" pin="1"/><net_sink comp="116" pin=14"/></net>
+
+<net id="227"><net_src comp="179" pin="3"/><net_sink comp="224" pin=0"/></net>
+
+<net id="228"><net_src comp="224" pin="1"/><net_sink comp="116" pin=8"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: m_axis_video_V_data_V | {4 }
+	Port: m_axis_video_V_keep_V | {4 }
+	Port: m_axis_video_V_strb_V | {4 }
+	Port: m_axis_video_V_user_V | {4 }
+	Port: m_axis_video_V_last_V | {4 }
+	Port: m_axis_video_V_id_V | {4 }
+	Port: m_axis_video_V_dest_V | {4 }
+ - Input state : 
+	Port: AXI_inverter : s_axis_video_V_data_V | {2 }
+	Port: AXI_inverter : s_axis_video_V_keep_V | {2 }
+	Port: AXI_inverter : s_axis_video_V_strb_V | {2 }
+	Port: AXI_inverter : s_axis_video_V_user_V | {2 }
+	Port: AXI_inverter : s_axis_video_V_last_V | {2 }
+	Port: AXI_inverter : s_axis_video_V_id_V | {2 }
+	Port: AXI_inverter : s_axis_video_V_dest_V | {2 }
+	Port: AXI_inverter : VidOrig_nVideoInv | {1 }
+  - Chain level:
+	State 1
+	State 2
+		pix_out_data_V : 1
+		tmp_data_V : 1
+	State 3
+	State 4
+	State 5
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|-----------------------------------|---------|---------|
+| Operation|          Functional Unit          |    FF   |   LUT   |
+|----------|-----------------------------------|---------|---------|
+|    xor   |       pix_out_data_V_fu_173       |    0    |    8    |
+|----------|-----------------------------------|---------|---------|
+|  select  |         tmp_data_V_fu_179         |    0    |    8    |
+|----------|-----------------------------------|---------|---------|
+|   read   | VidOrig_nVideoInv_read_read_fu_72 |    0    |    0    |
+|          |        empty_16_read_fu_98        |    0    |    0    |
+|----------|-----------------------------------|---------|---------|
+| nbreadreq|        tmp_nbreadreq_fu_78        |    0    |    0    |
+|----------|-----------------------------------|---------|---------|
+|   write  |          grp_write_fu_116         |    0    |    0    |
+|----------|-----------------------------------|---------|---------|
+|   trunc  |            empty_fu_141           |    0    |    0    |
+|----------|-----------------------------------|---------|---------|
+|          |        pix_in_data_V_fu_145       |    0    |    0    |
+|          |        pix_in_keep_V_fu_149       |    0    |    0    |
+|          |        pix_in_strb_V_fu_153       |    0    |    0    |
+|extractvalue|        pix_in_user_V_fu_157       |    0    |    0    |
+|          |        pix_in_last_V_fu_161       |    0    |    0    |
+|          |         pix_in_id_V_fu_165        |    0    |    0    |
+|          |        pix_in_dest_V_fu_169       |    0    |    0    |
+|----------|-----------------------------------|---------|---------|
+|   Total  |                                   |    0    |    16   |
+|----------|-----------------------------------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++---------------------+--------+
+|                     |   FF   |
++---------------------+--------+
+|    empty_reg_186    |    1   |
+|pix_in_dest_V_reg_219|    1   |
+| pix_in_id_V_reg_214 |    1   |
+|pix_in_keep_V_reg_194|    1   |
+|pix_in_last_V_reg_209|    1   |
+|pix_in_strb_V_reg_199|    1   |
+|pix_in_user_V_reg_204|    1   |
+|  tmp_data_V_reg_224 |    8   |
++---------------------+--------+
+|        Total        |   15   |
++---------------------+--------+
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+
+|           |   FF   |   LUT  |
++-----------+--------+--------+
+|  Function |    0   |   16   |
+|   Memory  |    -   |    -   |
+|Multiplexer|    -   |    -   |
+|  Register |   15   |    -   |
++-----------+--------+--------+
+|   Total   |   15   |   16   |
++-----------+--------+--------+

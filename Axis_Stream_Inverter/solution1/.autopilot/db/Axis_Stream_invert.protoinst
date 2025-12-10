@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"Axis_Stream_invert": {
+			"proto_instances": {
+			}
+		}
+	}
+}

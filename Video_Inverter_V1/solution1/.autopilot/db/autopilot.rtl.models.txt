@@ -1,0 +1,3 @@
+AXI_inverter_CTRL_BUS_s_axi
+regslice_core
+AXI_inverter

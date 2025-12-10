@@ -1,0 +1,1 @@
+-wto "06a8fc9587c9404fb053403956b11118" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" -L "xpm" --snapshot "tb_bit_extraction_behav" "xil_defaultlib.tb_bit_extraction" -log "elaborate.log" 

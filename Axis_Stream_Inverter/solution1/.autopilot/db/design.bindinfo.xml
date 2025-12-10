@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BindInfo>
+	<BindNode BINDTYPE="op" DISPLAY="bind_op xor" ID="" IMPL="auto" LATENCY="0" OPTYPE="xor" PRAGMA="" RTLNAME="r_V_fu_181_p2" SOURCE="D:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_int_base.h:909" VARIABLE="r_V" MODULE="Axis_Stream_invert" LOOP="VITIS_LOOP_18_1" BUNDLEDNAME="" DSP="0" BRAM="0" URAM="0"/>
+	<BindNode BINDTYPE="op" DISPLAY="bind_op select" ID="" IMPL="auto_sel" LATENCY="0" OPTYPE="select" PRAGMA="" RTLNAME="tmp_data_V_2_fu_187_p3" SOURCE="Axis_Inverter.cpp:20" VARIABLE="tmp_data_V_2" MODULE="Axis_Stream_invert" LOOP="VITIS_LOOP_18_1" BUNDLEDNAME="" DSP="0" BRAM="0" URAM="0"/>
+	<BindNode BINDTYPE="adapter" DISPLAY="bind_adapter axilite" ID="" IMPL="" LATENCY="" OPTYPE="" PRAGMA="yes" RTLNAME="CTRL_s_axi_U" SOURCE="" VARIABLE="" MODULE="Axis_Stream_invert" LOOP="" BUNDLEDNAME="CTRL" DSP="0" BRAM="0" URAM="0"/>
+</BindInfo>

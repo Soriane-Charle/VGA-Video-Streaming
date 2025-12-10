@@ -1,0 +1,4 @@
+<VitisHLS:BurstInfo>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="CouldNotAnalyzeBoundsPatternMissed" src_info="VGA_Incrust/Video_Incrust.cpp:48:19" msg_id="214-252" msg_severity="INFO" msg_body="Could not analyze the loop bounds" resolution="214-252" LoopLoc="VGA_Incrust/Video_Incrust.cpp:48:19" LoopName="VITIS_LOOP_48_1" ParentFunc="Video_incrusion(hls::stream&lt;hls::axis&lt;ap_uint&lt;8&gt;, 1ul, 1ul, 1ul&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;8&gt;, 1ul, 1ul, 1ul&gt;, 0&gt;&amp;, ap_uint&lt;8&gt;, bool)"/>
+</VitisHLS:BurstInfo>
+
